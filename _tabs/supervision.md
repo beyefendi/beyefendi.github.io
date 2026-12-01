@@ -19,7 +19,7 @@ PhD
 -----------
 
 1.  **Cape -Locate and Protect**  
-    2026 | Oussama Dairi | UMEA & KTH 
+    2026 | Oussama Dairi | UMEÅ & KTH 
 2.  **Privacy-preserving machine learning services through hybrid homomorphic encryption**  
     2025 | Anton Israelsson | RISE & Uppsala University
 {: reversed="reversed"}

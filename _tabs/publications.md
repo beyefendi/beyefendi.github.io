@@ -12,7 +12,7 @@ Conference Proceedings
 
 1.  <span class="pub-authors">**E. Süren**, R.E. From, A. Timsäter</span>  
     <span class="pub-title">**Breaking the Code Guard: When Aggregate Metrics Hide Guardrail Failures**</span>  
-    <span class="pub-venue">_1th ACSAC Workshop on Agentic AI in Offensive and Defensive Cyber Operations (AIDC'26)_, December 2026.</span>  
+    <span class="pub-venue">_1st ACSAC Workshop on Agentic AI in Offensive and Defensive Cyber Operations (AIDC'26)_, December 2026.</span>  
 2.  <span class="pub-authors">**E. Süren**, R.E. From, A. Timsäter</span>  
     <span class="pub-title">**From Guardrail Leak to Agentic Infrastructure Compromise: Lateral Movement Across an LLM-Orchestrated Kubernetes Platform**</span>  
     <span class="pub-venue">_3rd ACM CCS Workshop on Large AI Systems and Models with Privacy and Safety Analysis (LAMPS'26)_, November 2026.</span>  

@@ -1,12 +1,12 @@
 ## News
 
+*   **Nov 28**: **[Paper]** Rejected by ACM SAC (co-supervisor).
 *   **Nov 15**: **[Paper]** Presented at ACM CCS LAMPS.
 *   **Nov 6**: **[Grant]** Accepted by the Swedish Research Council (VR).
 *   **Oct 23**: **[Paper]** Accepted by ACSAC AIDC Workshop.
 *   **Oct 21**: **[Paper]** Rejected by NDSS.
 *   **Oct 7**: **[Grant]** Writing a proposal for NordForsk.
 *   **Oct 2**: **[Interview]** "Anthropic's AI misuse report" - [Dagens industri](https://www.di.se/debatt/hoten-i-den-nya-ai-varlden/).
-*   **Oct 2**: **[Paper]** Submitted to ACM SAC (co-supervisor).
 *   **Sep 28**: **[Paper]** Rejected by NordSec (co-supervisor).
 *   **Sep 11**: **[Interview]** "AI Agents Escapes" - [SvD Tech](https://www.svd.se/a/vrGP14/ai-agenter-fran-open-ai-hackar-pa-egen-hand-forskare-varnar-det-ar-science-fiction).
 *   **Sep 10**: **[Paper]** Rejected by ACM CCS AISec.
