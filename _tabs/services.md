@@ -26,6 +26,8 @@ Administrative Service & Membership
 Technical Program Committee
 ---------------------------
 
+* [**USENIX Security Symposium – Artifact Evaluation Committee (AEC)**](https://secartifacts.github.io/usenixsec2027/organizers)  
+  2027 | Member
 * [**IFIP International Information Security and Privacy Conference (IFIP SEC)**](https://ifipsec.org/)  
   2027 | Member
 * [**Nordic Conference on Secure IT systems (NordSec)**](https://nordsec2024.kau.se/)  
