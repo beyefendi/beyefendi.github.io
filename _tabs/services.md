@@ -30,6 +30,8 @@ Technical Program Committee
   2027 | Member
 * [**IFIP International Information Security and Privacy Conference (IFIP SEC)**](https://ifipsec.org/)  
   2027 | Member
+* [**Annual Computer Security Applications Conference (ACSAC) - AIDC**](https://aidcworkshop.github.io/#schedule)  
+  2026 | Session chair
 * [**Nordic Conference on Secure IT systems (NordSec)**](https://nordsec2024.kau.se/)  
   2024 - current | Member
 * [**DFIR Review (DFIRR)**](https://dfir.pubpub.org/)  

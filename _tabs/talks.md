@@ -9,11 +9,11 @@ order: 2
 CCS'26 Decoded: Ins & Outs
 -----------------------------------
 
-<i class="fa-regular fa-calendar"></i> <span class="talk-date">2026-12-02</span> | <i class="fa-solid fa-location-dot"></i> <span class="talk-location">Stockholm</span> | <i class="fa fa-bookmark"></i> <span class="talk-venue">Cybercampus Graduate School</span> | <i class="fa fa-thumbs-up"></i> [Link 1](/assets/img/talks/2026-12-kth-ccs26-report-2.jpg) [Link 2](/assets/img/talks/2026-12-kth-ccs26-report-3.jpg) [Link 2](/assets/img/talks/2026-12-kth-ccs26-report-4.jpg)
+<i class="fa-regular fa-calendar"></i> <span class="talk-date">2026-12-02</span> | <i class="fa-solid fa-location-dot"></i> <span class="talk-location">Stockholm</span> | <i class="fa fa-bookmark"></i> <span class="talk-venue">Cybercampus Graduate School</span> | <i class="fa fa-thumbs-up"></i> [Link 1](/assets/img/talks/2026-12-kth-ccs26-report-2.jpg) [Link 2](/assets/img/talks/2026-12-kth-ccs26-report-3.jpg) [Link 3](/assets/img/talks/2026-12-kth-ccs26-report-4.jpg)
 
 ![Dr. Emre Süren, ACM CCS 2026, field report, KTH, AI agents, LLM security, research trends, author keywords](/assets/img/talks/2026-12-kth-ccs26-report-1.jpg){: w="100" h="100" .left .talk-img}
 
-Dr. Emre Süren shared his field report from **ACM CCS 2026** with PhD students at **Cybercampus Graduate School**: facts, trends and reflections. The record edition, 14.4% acceptance rate, with **Machine Learning & Security** the largest and hardest track at 8.7%. From the **ACM author keywords**, papers on LLMs or agents rose from about 10% to **17.8%**, and **agent papers from 1 to 15** in a year. LLMs lead the keywords, while cryptography (zero-knowledge, MPC, post-quantum, homomorphic encryption) owns the widest vocabulary.
+Dr. Emre Süren shared his field report from **ACM CCS 2026** with **Cybercampus** PhD students: facts, trends and reflections. The record edition, 14.4% acceptance rate, with **Machine Learning & Security** the largest and hardest track at 8.7%. From the **ACM author keywords**, papers on LLMs or agents rose from about 10% to **17.8%**, and **agent papers from 1 to 15** in a year. LLMs lead the keywords, while cryptography (zero-knowledge, MPC, post-quantum, homomorphic encryption) owns the widest vocabulary.
 
 * * *
 
