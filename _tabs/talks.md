@@ -13,7 +13,7 @@ Breaking the Code Guard: When Aggregate Metrics Hide Guardrail Failures
 
 ![Dr. Emre Süren, AIDC, ACSAC 2026, Los Angeles, code guardrail, LLM judge, guardrail bypass](/assets/img/talks/undisclosed.jpg){: w="100" h="100" .left .talk-img}
 
-Dr. Emre Süren presented the accepted paper *Breaking the Code Guard: When Aggregate Metrics Hide Guardrail Failures* at the **AIDC Workshop**, part of **ACSAC 2026**. Across 200,749 attack attempts against a code guardrail, the overall attack success rate was only **4.54%**, yet it hid a **250-fold gap**: **OS enumeration** succeeded 19.19% of the time, while personal-field retrieval succeeded 0.08%. The talk argues for measuring guardrails **per policy category**, removing dangerous capabilities instead of filtering them, and never letting a guardrail stand alone.
+Dr. Emre Süren presented the accepted paper *Breaking the Code Guard: When Aggregate Metrics Hide Guardrail Failures* at the **AIDC Workshop**, part of **ACSAC 2026**. Across 200K attack attempts against a code guardrail, the overall attack success rate was only around **5%**, yet it hid a **250-fold gap**: **OS enumeration** succeeded around **20%** of the time. The talk argues for measuring guardrails **per policy category**, removing dangerous capabilities instead of filtering them, and never letting a guardrail stand alone.
 
 * * *
 
