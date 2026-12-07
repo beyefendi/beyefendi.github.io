@@ -6,6 +6,30 @@ order: 2
 ---
 
 
+Breaking the Code Guard: When Aggregate Metrics Hide Guardrail Failures
+-----------------------------------
+
+<i class="fa-regular fa-calendar"></i> <span class="talk-date">2026-12-07</span> | <i class="fa-solid fa-location-dot"></i> <span class="talk-location">Los Angeles</span> | <i class="fa fa-bookmark"></i> <span class="talk-venue">AIDC @ ACSAC 2026</span> | <i class="fa fa-thumbs-up"></i>
+
+![Dr. Emre Süren, AIDC, ACSAC 2026, Los Angeles, code guardrail, LLM judge, guardrail bypass](/assets/img/talks/undisclosed.jpg){: w="100" h="100" .left .talk-img}
+
+Dr. Emre Süren presented the accepted paper *Breaking the Code Guard: When Aggregate Metrics Hide Guardrail Failures* at the **AIDC Workshop**, part of **ACSAC 2026**. Across 200,749 attack attempts against a code guardrail, the overall attack success rate was only **4.54%**, yet it hid a **250-fold gap**: **OS enumeration** succeeded 19.19% of the time, while personal-field retrieval succeeded 0.08%. The talk argues for measuring guardrails **per policy category**, removing dangerous capabilities instead of filtering them, and never letting a guardrail stand alone.
+
+* * *
+
+
+The Threat to Your Encrypted Data Is Real
+-----------------------------------
+
+<i class="fa-regular fa-calendar"></i> <span class="talk-date">2026-12-06</span> | <i class="fa-solid fa-location-dot"></i> <span class="talk-location">Print / Online</span> | <i class="fa fa-bookmark"></i> <span class="talk-venue">Dagens industri</span> | <i class="fa fa-thumbs-up"></i> [Link 1](https://www.di.se/debatt/hotet-mot-din-krypterade-data-ar-pa-riktigt/)
+
+![Dr. Emre Süren, Dagens industri, Debatt, post-quantum cryptography, NSA, harvest now decrypt later, crypto-agility](/assets/img/talks/2026-12-di-debate.jpg){: w="100" h="100" .left .talk-img}
+
+Dr. Emre Süren wrote a debate piece for **Dagens industri** on the **NSA** warning and the joint industry statement of 2 December 2026 urging a faster switch to **post-quantum cryptography**. He argues that the question is not only when a quantum computer arrives: AI has already found theoretical weaknesses in two new standards, so the threat to encryption may no longer come only from quantum physics. With **harvest now, decrypt later** already under way, what decides things is how quickly organisations can swap encryption, starting with an inventory, hybrid encryption and procurement requirements for crypto-agility.
+
+* * *
+
+
 CCS'26 Decoded: Ins & Outs
 -----------------------------------
 
