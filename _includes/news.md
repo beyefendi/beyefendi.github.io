@@ -1,9 +1,10 @@
 ## News
 
+*   **Dec 7**: **[Paper]** Presented at ACSAC AIDC Workshop.
+*   **Dec 2**: **[Paper]** Submitted to DIMVA (co-supervisor).
 *   **Nov 28**: **[Paper]** Rejected by ACM SAC (co-supervisor).
 *   **Nov 15**: **[Paper]** Presented at ACM CCS LAMPS.
 *   **Nov 6**: **[Grant]** Accepted by the Swedish Research Council (VR).
-*   **Oct 23**: **[Paper]** Accepted by ACSAC AIDC Workshop.
 *   **Oct 21**: **[Paper]** Rejected by NDSS.
 *   **Oct 7**: **[Grant]** Writing a proposal for NordForsk.
 *   **Oct 2**: **[Interview]** "Anthropic's AI misuse report" - [Dagens industri](https://www.di.se/debatt/hoten-i-den-nya-ai-varlden/).
