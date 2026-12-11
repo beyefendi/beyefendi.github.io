@@ -5,7 +5,7 @@ order: 10
 compress_html: false
 ---
 
-I am an offensive security researcher working on **Generative AI security**, **LLMs for vulnerability discovery**, and **AI-driven cyber threat intelligence**. Here is the path that led here. I have a special focus in research with national-security relevance and contributions to the open-source community.
+I am an offensive security researcher working on **Generative AI security**, **LLMs for vulnerability discovery**, and **AI-driven cyber threat intelligence**. I have a special focus in research with national-security relevance and contributions to the open-source community.
 
 <div class="ss-timeline">
 
