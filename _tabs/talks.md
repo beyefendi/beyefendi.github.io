@@ -14,7 +14,7 @@ Breaking the Code Guard: When Aggregate Metrics Hide Guardrail Failures
 
 ![Dr. Emre Süren, AIDC, ACSAC 2026, Los Angeles, code guardrail, LLM judge, guardrail bypass](/assets/img/talks/2026-12-acsac-1.jpg){: w="100" h="100" .left .talk-img}
 
-Dr. Emre Süren presented the accepted paper *Breaking the Code Guard: When Aggregate Metrics Hide Guardrail Failures* at the **AIDC Workshop**, part of **ACSAC 2026**. Across 200K attack attempts against a code guardrail, the overall attack success rate was only around **5%**, yet it hid a **250-fold gap**: **OS enumeration** succeeded around **20%** of the time. The talk argues for measuring guardrails **per policy category**, removing dangerous capabilities instead of filtering them, and never letting a guardrail stand alone.
+Dr. Emre Süren presented the accepted paper *Breaking the Code Guard: When Aggregate Metrics Hide Guardrail Failures* at the **AIDC Workshop**, part of **ACSAC 2026**. Across 200K attack attempts against a code guardrail, the overall attack success rate was only around **5%**, yet it hid a **250-fold gap**: **OS enumeration** succeeded around **20%** of the time. The talk argues for measuring guardrails **per policy category**, removing dangerous capabilities instead of filtering them, and never letting a guardrail stand alone. Dr. Süren also chaired a session: Attacks on Agent Inputs, Skills and Tools.
 
 </div>
 
@@ -219,6 +219,17 @@ Offensive AI Agents: How They Operate?
 ![Dr. Emre Süren, Royal Hacking Lab, US delegation, Swedish Embassy in the US, Offensive AI agents, Agentic operations, Offensive security](/assets/img/talks/2026-03-us-embassy-delegation.jpg){: w="100" h="100" .left .talk-img}
 
 Dr. Emre Süren presented to a delegation of venture capital leaders and representatives from the U.S. Government’s foreign affairs community visiting Sweden, coordinated with the **Swedish Embassy in the US**. He showcased his current research on **offensive-operation agents**, comparing modern agentic workflows with manual exploitation techniques from earlier eras. The discussion expanded into practical use cases for **personal agents** that he uses to manage day-to-day work and life.
+
+* * *
+
+IoT Hacking
+-----------------------------------
+
+<i class="fa-regular fa-calendar"></i> <span class="talk-date">2026-03-19</span> | <i class="fa-solid fa-location-dot"></i> <span class="talk-location">Online</span> | <i class="fa fa-bookmark"></i> <span class="talk-venue">UR Play – Sverige forskar</span> | <i class="fa fa-thumbs-up"></i> [Link 1](https://www.youtube.com/playlist?list=PLHSZe6NjhTwXbYs7to35R18PeOsoklcYW)
+
+![Dr. Emre Süren, UR Play, Sverige forskar, IoT hacking, interview, Royal Hacking Lab](/assets/img/talks/undisclosed.jpg){: w="100" h="100" .left .talk-img}
+
+Dr. Emre Süren was interviewed on **IoT hacking** for the **UR Play** series *Sverige forskar*.
 
 * * *
 
