@@ -21,6 +21,11 @@ Current Grants
     PI | 2,000,000 SEK (~0.18M €)
     Project | [AI based Cyber Threat Intelligence research](https://www.digitalfutures.kth.se/project/cortex-an-llm-driven-framework-for-enhanced-cti/) [(LinkedIn)](https://www.linkedin.com/posts/royal-hacking-lab_exciting-news-our-researcher-dr-activity-7385348213190426624-DWOF)    
 
+*   **Offensive LLM Security: Honeypots and Vulnerability Discovery (NAISS 2026/4-1797)**
+    
+    *2027 – 2027* | [National Academic Infrastructure for Super-computing in Sweden](https://supr.naiss.se/)
+    PI | 5,000 GiB Storage + 100 GPU-h/month
+
 
 <!-- Applied -->
 <!-- ------- -->
