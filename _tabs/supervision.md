@@ -27,59 +27,61 @@ PhD
 Masters [⛓️‍💥](https://www.diva-portal.org/smash/resultList.jsf?dswid=-4097&query=emre+süren)
 -------
 
-1.  **LLM-Assisted Penetration Testing**  
+1.  **AI-Supported Negative Security Testing**  
+    2027 - | Daniel Svensson | Saab & KTH
+2.  **LLM-Assisted Penetration Testing**  
     2027 - | Axel Axhag | KTH
-2.  **Scripted and Optimisation-Based Red Teaming of AI Systems**  
+3.  **Scripted and Optimisation-Based Red Teaming of AI Systems**  
     2027 - | Fadi Zemzemi | Uppsala University
-3.  **Agentic Red Teaming of AI Systems: A Comparison of Open-Source Attack Agents Against Vulnerable LLM Applications**  
+4.  **Agentic Red Teaming of AI Systems: A Comparison of Open-Source Attack Agents Against Vulnerable LLM Applications**  
     2027 - | Felix Bergqvist Widström | KTH
-4.  **Enhancing LLM responses for Honeypots tailored to Industrial Control Protocols**  
+5.  **Enhancing LLM responses for Honeypots tailored to Industrial Control Protocols**  
     2026 - | Max Engman | KTH
-5.  **Temporal and Contextual Fidelity: Achieving High-Realism in LLM-Driven Honeypots through Dynamic State Management**  
+6.  **Temporal and Contextual Fidelity: Achieving High-Realism in LLM-Driven Honeypots through Dynamic State Management**  
     2026 - | Linda Widell | KTH
-6.  **Implementing penetration testing methodologies for embedded systems**  
+7.  **Implementing penetration testing methodologies for embedded systems**  
     2025 - | Roy Dolonius | KTH
-7.  **Benchmarking Autonomous LLM-Based Penetration Testing Frameworks Across Backbone Models**  
+8.  **Benchmarking Autonomous LLM-Based Penetration Testing Frameworks Across Backbone Models**  
     2025 - | Anton Rådberg | KTH
-8.  **Penetration testing security weaknesses in embedded devices**  
+9.  **Penetration testing security weaknesses in embedded devices**  
     2025 - | Ísak Arnar Kolbeins | KTH
-9.  **Analyzing and exploiting vulnerabilities in the Raspberry Pi compute module**  
+10. **Analyzing and exploiting vulnerabilities in the Raspberry Pi compute module**  
     2025 - | Hassan El Ghamri | KTH
-10.  **Adversarial Evasion of the Two-Phase Guardian Agent**  
+11. **Adversarial Evasion of the Two-Phase Guardian Agent**  
     2026 - | Melvin Sandberg | KTH
-11. **Cyber Threat Intelligence from Adaptive Deception: Analyzing Attacker Behavior in LLM-Powered Honeypot Environments**  
+12. **Cyber Threat Intelligence from Adaptive Deception: Analyzing Attacker Behavior in LLM-Powered Honeypot Environments**  
     2026 - | Adam Maeedi | KTH
-12. **De-obfuscating and clustering potentially malicious JavaScript injected Swedish webpages**  
+13. **De-obfuscating and clustering potentially malicious JavaScript injected Swedish webpages**  
     2025 - | Hávar Sigurðarson | Stockholm University
-13. **Design and Evaluation of Memory Analytics Measures for Windows 11 Forensics**  
+14. **Design and Evaluation of Memory Analytics Measures for Windows 11 Forensics**  
     2024 - | Edward Norberg | KTH
-14. [**Honeypot LLM: Optimizing LLM Strategic Deception for High-Interaction Network Honeypots**](https://urn.kb.se/resolve?urn=urn:nbn:se:kth:diva-391087)  
+15. [**Honeypot LLM: Optimizing LLM Strategic Deception for High-Interaction Network Honeypots**](https://urn.kb.se/resolve?urn=urn:nbn:se:kth:diva-391087)  
     2026 - 2026 | Jonathan Shahi | KTH
-15. [**Fuzzing Matter(s) : Stateful black-box fuzzer implementation for Matter protocol devices**](https://urn.kb.se/resolve?urn=urn:nbn:se:kth:diva-386115)  
+16. [**Fuzzing Matter(s) : Stateful black-box fuzzer implementation for Matter protocol devices**](https://urn.kb.se/resolve?urn=urn:nbn:se:kth:diva-386115)  
     2025 - 2026 | Marco Campione | KTH
-16. [**Large Language Models for Software Vulnerability Discovery and Exploitation**](https://urn.kb.se/resolve?urn=urn:nbn:se:kau:diva-110683)  
+17. [**Large Language Models for Software Vulnerability Discovery and Exploitation**](https://urn.kb.se/resolve?urn=urn:nbn:se:kau:diva-110683)  
     2025 - 2026 | Gabriel Gerdin | Karlstad University
-17. [**Fine-Tuning Small Open-Weight LLMs for Cybersecurity**](https://urn.kb.se/resolve?urn=urn:nbn:se:kth:diva-381430)  
+18. [**Fine-Tuning Small Open-Weight LLMs for Cybersecurity**](https://urn.kb.se/resolve?urn=urn:nbn:se:kth:diva-381430)  
     2024 - 2026 | Roni Henareh | KTH
-18. [**A Penetration Testing and Vulnerability Analysis Approach: Examining Security Risks, Vulnerabilities, and Mitigation Strategies in Swedish Banking, Parking, Delivery, Transport, and Healthcare Apps**](https://urn.kb.se/resolve?urn=urn:nbn:se:kth:diva-375905)  
+19. [**A Penetration Testing and Vulnerability Analysis Approach: Examining Security Risks, Vulnerabilities, and Mitigation Strategies in Swedish Banking, Parking, Delivery, Transport, and Healthcare Apps**](https://urn.kb.se/resolve?urn=urn:nbn:se:kth:diva-375905)  
     2025 - 2025 | Rahila Kundan | KTH
-19. [**What are the most effective static analysis, dynamic analysis, and reverse engineering methodologies for identifying and evaluating security vulnerabilities in mobile applications?**](https://urn.kb.se/resolve?urn=urn:nbn:se:kth:diva-375340)  
+20. [**What are the most effective static analysis, dynamic analysis, and reverse engineering methodologies for identifying and evaluating security vulnerabilities in mobile applications?**](https://urn.kb.se/resolve?urn=urn:nbn:se:kth:diva-375340)  
     2025 - 2025 | Yamini Balannagari | KTH
-20. [**Triggering false alarms in computer networks**](https://urn.kb.se/resolve?urn=urn:nbn:se:kth:diva-369645)  
+21. [**Triggering false alarms in computer networks**](https://urn.kb.se/resolve?urn=urn:nbn:se:kth:diva-369645)  
     2024 - 2025 | Peter Daniel | KTH
-21. [**Memory corruption in IoT: Extending PatrIoT to hunt memory corruption bugs**](https://urn.kb.se/resolve?urn=urn:nbn:se:kth:diva-351806)  
+22. [**Memory corruption in IoT: Extending PatrIoT to hunt memory corruption bugs**](https://urn.kb.se/resolve?urn=urn:nbn:se:kth:diva-351806)  
     2023 - 2024 | Erik Mickols | KTH
-22. [**Threat modeling and security evaluation of Shelly TRV and Meross Smart Thermostat**](https://www.diva-portal.org/smash/record.jsf?pid=diva2:1816832)  
+23. [**Threat modeling and security evaluation of Shelly TRV and Meross Smart Thermostat**](https://www.diva-portal.org/smash/record.jsf?pid=diva2:1816832)  
     2023 - 2023 | Adam Lindberg | KTH
-23. [**Nationwide password patterns of Swedish people**](https://www.diva-portal.org/smash/record.jsf?pid=diva2:1751652)  
+24. [**Nationwide password patterns of Swedish people**](https://www.diva-portal.org/smash/record.jsf?pid=diva2:1751652)  
     2022 - 2022 | Daniel Gustafsson | KTH
-24. [**Automated security analysis of firmware**](https://www.diva-portal.org/smash/record.jsf?pid=diva2:1704788)  
+25. [**Automated security analysis of firmware**](https://www.diva-portal.org/smash/record.jsf?pid=diva2:1704788)  
     2022 - 2022 | Farrokh Bolandi | KTH
-25. [**(Classified) Hacking the airport X-ray machine**](https://urn.kb.se/resolve?urn=urn:nbn:se:kth:diva-348491)  
+26. [**(Classified) Hacking the airport X-ray machine**](https://urn.kb.se/resolve?urn=urn:nbn:se:kth:diva-348491)  
     2022 - 2022 | Felix Zuber | KTH
-26. [**Threat modeling and penetration testing of an IoT product. Yanzi IoT network**](https://www.diva-portal.org/smash/record.jsf?pid=diva2:1636796)  
+27. [**Threat modeling and penetration testing of an IoT product. Yanzi IoT network**](https://www.diva-portal.org/smash/record.jsf?pid=diva2:1636796)  
     2021 - 2021 | Diyala Isabar | KTH
-27. [**Security analysis of a Beckhoff CX-9020 programmable logic controller**](https://www.diva-portal.org/smash/record.jsf?pid=diva2:1603740)  
+28. [**Security analysis of a Beckhoff CX-9020 programmable logic controller**](https://www.diva-portal.org/smash/record.jsf?pid=diva2:1603740)  
     2021 - 2021 | Liam Carter | KTH
 {: reversed="reversed"}
 
