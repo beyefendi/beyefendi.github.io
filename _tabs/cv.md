@@ -87,5 +87,6 @@ Publicly Exploit Development
 Annual Reports
 --------------
 
+* [**2026**](/assets/cv/suren-annual-report-2026.pdf)
 * [**2025**](/assets/cv/suren-annual-report-2025.pdf)
 * [**2024**](/assets/cv/suren-annual-report-2024.pdf)
