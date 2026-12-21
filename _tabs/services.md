@@ -46,6 +46,7 @@ Technical Program Committee
 Reviewer
 --------
 
+2026 | [**International Journal of Information Security (IJIS)**](https://link.springer.com/journal/10207)  
 2026 | [**Scientific Reports**](https://www.nature.com/srep/)  
 2025 | [**World Wide Web**](https://link.springer.com/journal/11280)  
 2025 | [**Journal of Computer Virology and Hacking Techniques (JCVHT)**](https://link.springer.com/journal/11416)  
